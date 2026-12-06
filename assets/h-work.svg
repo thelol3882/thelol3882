@@ -9,7 +9,7 @@
     @media (prefers-reduced-motion: reduce) { .ga, .gb, .l, .cur { animation: none !important; opacity: 1; } }
   </style>
   <rect x="0" y="12" width="10" height="44" fill="#f3e600"/>
-  <text x="28" y="48" class="m" fill="#ff3b5c">04</text>
+  <text x="28" y="48" class="m" fill="#ff3b5c">02</text>
   <g class="k">
     <text x="78" y="51" fill="#ff3b5c" opacity=".7" class="ga">GIGS</text>
     <text x="80" y="49" fill="#5ef6ff" opacity=".7" class="gb">GIGS</text>
